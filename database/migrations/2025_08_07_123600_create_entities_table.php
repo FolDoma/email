@@ -13,6 +13,10 @@ return new class extends Migration
     {
         Schema::create('entities', function (Blueprint $table) {
             $table->id();
+            $table->string('qr_code');
+            $table->string('class');
+            $table->string('name');
+            $table->string('email');
             $table->timestamps();
         });
     }
